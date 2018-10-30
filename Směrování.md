@@ -9,6 +9,6 @@ O směrování stránek v aplikaci se bude starat Angular. Na straně PHP se bud
 ## Metoda dotazu
 API podporuje všechny metody dotazu:
 - GET - získání dat
-- POST - vytvoření dat
-- PUT - pouze aktualizace dat
+- PATCH - akutualizace dat
+- PUT - vložení nových dat
 - DELETE - smazání dat
