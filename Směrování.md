@@ -10,5 +10,6 @@ O směrování stránek v aplikaci se bude starat Angular. Na straně PHP se bud
 API podporuje všechny metody dotazu:
 - GET - získání dat
 - PATCH - akutualizace dat
+- POST - pouze pro nahrávání multipart dat (obrázky, soubory)
 - PUT - vložení nových dat
 - DELETE - smazání dat
